@@ -121,8 +121,8 @@ main { padding-bottom: 20vh; }
   pointer-events: auto;
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 6px 10px;
+  gap: 12px;
+  padding: 6px 15px;
   font-size: 15px;
   transform: rotate(var(--rot, 0deg));
   animation: pop-in 0.18s ease-out;
