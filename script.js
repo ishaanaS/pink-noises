@@ -26,6 +26,7 @@ const CONFIG = {
     "Are you still listening?",
     "SAVE",
     "HOT DEALS",
+    "Congratulations! YOU WON!"
   ],
 
   // keys 0–9 to force intensity (0 = calm, 9 = full).
