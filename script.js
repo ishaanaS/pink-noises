@@ -295,7 +295,7 @@ function updateSwarm(dt, t) {
   blot.kick *= 0.9;
 
   // ants arrive from the edges of the screen
-  const wanted = Math.floor(level * 600);
+  const wanted = Math.floor(level * 700);
   if (ants.length < wanted && Math.random() < 0.6) ants.push(makeAnt());
   if (ants.length > wanted) ants.pop();
 
