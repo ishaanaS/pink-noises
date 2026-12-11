@@ -366,7 +366,7 @@ const Sound = {
     noise.connect(this.noiseFilter).connect(this.noiseGain).connect(this.synthBus);
     noise.start();
 
-    // your own audio file, if set
+    // personal audio file badd me 
     if (CONFIG.audioFile) {
       this.file = new Audio(CONFIG.audioFile);
       this.file.loop = true;
